@@ -1,6 +1,8 @@
 # API Documentation
 
-## Login
+## memberLogin
+* POST Request
+* No URL params
 
 ### Request
 ```json
@@ -27,7 +29,7 @@
 }
 ```
 
-## SignUp
+## membertSignUp
 
 ### Request
 ```json
