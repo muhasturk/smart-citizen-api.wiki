@@ -29,7 +29,9 @@
 }
 ```
 
-## membertSignUp
+## memberSignUp
+* POST Request
+* No URL params
 
 ### Request
 ```json
