@@ -1,1 +1,3 @@
-Welcome to the smart-citizen-api wiki!
+Smart Citizen API 
+
+https://github.com/muhasturk/smart-citizen-api/wiki/Service-Guide
