@@ -39,9 +39,13 @@
 ### Request
 ```json
 {
-    "fullName": "Mustafa Hasturk",
+    "name": "Mustafa",
+    "surname": "Hasturk",
     "email": "normal@info.com",
-    "password": "1234"
+    "password": "1234",
+    "phone": "5430011234",
+    "city": "Istanbul",
+    "district": "Uskudar"
 }
 ```
 
