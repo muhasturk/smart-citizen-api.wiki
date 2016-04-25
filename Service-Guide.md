@@ -20,7 +20,10 @@
         "name": "Mustafa",
         "surname": "Hasturk",
         "email": "normal@info.com",
-        "password": "Hashed value"
+        "password": "Hashed value",
+        "city": "Istanbul",
+        "district": "Uskudar",
+        "phone": "5430011234"
     },
     "exception": {
         "exceptionCode" : 1,
