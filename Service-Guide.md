@@ -17,7 +17,8 @@
 {
     "serviceCode": 0,
     "data": {
-        "fullName": "Mustafa Hasturk",
+        "name": "Mustafa",
+        "surname": "Hasturk",
         "email": "normal@info.com",
         "password": "Hashed value"
     },
