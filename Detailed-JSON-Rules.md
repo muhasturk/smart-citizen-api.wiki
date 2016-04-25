@@ -4,7 +4,7 @@
 * Must be '1' if service did not work properly.
 
 ## `exception` Dictionary
-* Must be empty if `serviceCode` is set '1'
+* Must be empty if `serviceCode` is set '0'
 * exception has two member. First `exceptionCode` and last one is `exceptionMessage`
 
 If serviceCode is 1, `data` key should return `JSON.null`
