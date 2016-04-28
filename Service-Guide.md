@@ -61,7 +61,8 @@
         "password": "Hashed value",
         "city": "Istanbul",
         "district": "Uskudar",
-        "phone": "5430011234"
+        "phone": "5430011234",
+        "institution":"Bağımsız"
     },
     "exception": {
         "exceptionCode" : 1,
