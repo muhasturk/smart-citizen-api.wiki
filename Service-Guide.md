@@ -62,7 +62,7 @@
         "city": "Istanbul",
         "district": "Uskudar",
         "phone": "5430011234",
-        "institution":"Bağımsız"
+        "institution": "Bağımsız"
     },
     "exception": {
         "exceptionCode" : 1,
