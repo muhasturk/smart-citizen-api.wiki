@@ -45,8 +45,8 @@
     "email": "normal@info.com",
     "password": "1234",
     "phone": "5430011234",
-    "city": "Istanbul",
-    "district": "Uskudar"
+    "city": "34",
+    "district": "3"
 }
 ```
 
