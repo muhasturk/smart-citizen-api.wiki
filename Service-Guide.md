@@ -23,6 +23,7 @@
         "password": "Hashed value",
         "city": "Istanbul",
         "district": "Uskudar",
+        "institution": "Falanca Belediyesi",
         "phone": "5430011234"
     },
     "exception": {
