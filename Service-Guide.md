@@ -8,7 +8,7 @@
 ```json
 {
     "email": "normal@info.com",
-    "password": "1234"
+    "password": "1234",
     "deviceToken": "unique_long_device_token"
 }
 ```
@@ -22,7 +22,6 @@
         "surname": "Hasturk",
         "email": "normal@info.com",
         "password": "Hashed value",
-        "phone": "5430011234"
     },
     "exception": null
 }
