@@ -9,6 +9,7 @@
 {
     "email": "normal@info.com",
     "password": "1234"
+    "deviceToken": "unique_long_device_token"
 }
 ```
 
@@ -21,15 +22,9 @@
         "surname": "Hasturk",
         "email": "normal@info.com",
         "password": "Hashed value",
-        "city": "Istanbul",
-        "district": "Uskudar",
-        "institution": "Falanca Belediyesi",
         "phone": "5430011234"
     },
-    "exception": {
-        "exceptionCode" : 1,
-        "exceptionMessage": "Default message from backend"
-    }
+    "exception": null
 }
 ```
 
@@ -44,8 +39,6 @@
     "surname": "Hasturk",
     "email": "normal@info.com",
     "password": "1234",
-    "phone": "5430011234",
-    "city": "34",
     "district": "3"
 }
 ```
@@ -58,30 +51,19 @@
         "name": "Mustafa",
         "surname": "Hasturk",
         "email": "normal@info.com",
-        "password": "Hashed value",
-        "city": "Istanbul",
-        "district": "Uskudar",
-        "phone": "5430011234",
-        "institution": "Bağımsız"
+        "password": "Hashed value"
     },
-    "exception": {
-        "exceptionCode" : 1,
-        "exceptionMessage": "Default message from backend"
+    "exception": null
     }
 }
 ```
 
-## getReportsOnMap
-* POST Request
+## getReports
+* GET Request
 * No URL params
 
 ### Request
-```json
-{
-    "email": "normal@info.com",
-    "password": "1234"
-}
-```
+https://mustafahasturk.com/api/v1/getReports
 
 ### Response
 ```json
