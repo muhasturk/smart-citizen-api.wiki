@@ -47,7 +47,7 @@
     "data": {
         "fullname": "Mustafa Hasturk",
         "email": "normal@info.com",
-        "instution": "0"
+        "instution": 0
     },
     "exception": null
     }
