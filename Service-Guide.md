@@ -70,7 +70,7 @@ https://mustafahasturk.com/api/v1/getReportsOnMap?reportType=0
         "description": "Falanca sorunların giderilmesi gerek",
         "id": "4",
         "latitude": "40.990347",
-        "longtitude": "28.719055",
+        "longitude": "28.719055",
         "reportType": "Çevre Temizliği",
         "title": "Falanca title"
      },
@@ -78,9 +78,45 @@ https://mustafahasturk.com/api/v1/getReportsOnMap?reportType=0
         "description": "Sokak lambaları sorunlu çalışmakta",
         "id": "15",
         "latitude": "40.994673",
-        "longtitude": "28.712522",
+        "longitude": "28.712522",
         "reportType": "Elektrik",
         "title": "Sokak Lambaları Sorunu"
+     }
+    ],
+    "exception": {
+        "exceptionCode" : 1,
+        "exceptionMessage": "Default message from backend"
+    }
+}
+```
+
+## getReportDetails
+* GET Request
+* URL params : reportId
+
+### Request
+https://mustafahasturk.com/api/v1/getReportDetails?reportId=4
+
+### Response
+```json
+{
+    "serviceCode": 0,
+    "data": [
+     {
+        "description": "Falanca sorunların giderilmesi gerek",
+        "problemId": "4",
+        "latitude": "40.990347",
+        "longitude": "28.719055",
+        "category": "Çevre Temizliği",
+        "title": "Falanca title",
+        "authorizedUser": "falanca kisi",
+        "city": "İstanbul", 
+        "district": "Avcılar",
+        "fullname": "Mustafa Hasturk", 
+        "neighborhood": "Falanca Mahallesi",
+        "state": "Görülmedi", 
+        "createdDate": "18-03-2016",
+        "updatedDate": "25-03-2016"
      }
     ],
     "exception": {
