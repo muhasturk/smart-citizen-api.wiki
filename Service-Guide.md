@@ -126,3 +126,48 @@ https://mustafahasturk.com/api/v1/getReportDetails?reportId=4
     }
 }
 ```
+## giveReport
+* POST Request
+* No URL params
+
+### Request
+```json
+{
+    "email": "normal@info.com",
+    "password": "1234",
+    "neighborhood": 1,
+    "longitude": 28.714455,
+    "latitude": 40.995466,
+    "locationDetail": "falanca sokak",
+    "title": "Elektrik direği problemi",
+    "description": "Sokağın ortasında bulunan elektrik direği arızalı",
+    "category": 1,
+    "imageUrl": "falancaadres.jpg"
+}
+```
+
+### Response
+```json
+{
+    "serviceCode": 0,
+    "data": {
+        "authorizedUser": null,
+        "category": "Elektrik",
+        "city": "İstanbul",
+        "createdDate": "05-05-2016",
+        "description": "Sokağın ortasında bulunan elektrik direği arızalı",
+        "district": "Avcılar",
+        "fullname": "Engin Işık",
+        "imageUrl": "falancaadres.jpg",
+        "latitude": 40.99.5466,
+        "longitude": 28.714455,
+        "neighborhood": "Üniversite Mahallesi",
+        "problemId": 38,
+        "state": "Görülmedi",
+        "title": "Elektrik direği problemi",
+        "updatedDate": null
+    },
+    "exception": null
+    }
+}
+```
