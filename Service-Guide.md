@@ -116,7 +116,8 @@ https://mustafahasturk.com/api/v1/getReportDetails?reportId=4
         "neighborhood": "Falanca Mahallesi",
         "state": "Görülmedi", 
         "createdDate": "18-03-2016",
-        "updatedDate": "25-03-2016"
+        "updatedDate": "25-03-2016",
+        "imageUrl": "falancaadres.jpg"
      }
     ],
     "exception": {
