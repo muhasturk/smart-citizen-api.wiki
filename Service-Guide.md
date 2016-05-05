@@ -159,7 +159,7 @@ https://mustafahasturk.com/api/v1/getReportDetails?reportId=4
         "district": "Avcılar",
         "fullname": "Engin Işık",
         "imageUrl": "falancaadres.jpg",
-        "latitude": 40.99.5466,
+        "latitude": 40.995466,
         "longitude": 28.714455,
         "neighborhood": "Üniversite Mahallesi",
         "problemId": 38,
