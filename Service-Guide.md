@@ -53,12 +53,13 @@
 }
 ```
 
-## getReports
+## getReportsOnMap
 * GET Request
-* No URL params
+* URL params : reportType
+* if there is no params, then result is same reportType=0
 
 ### Request
-https://mustafahasturk.com/api/v1/getReports
+https://mustafahasturk.com/api/v1/getReportsOnMap?reportType=0
 
 ### Response
 ```json
