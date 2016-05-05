@@ -18,10 +18,9 @@
 {
     "serviceCode": 0,
     "data": {
-        "name": "Mustafa",
-        "surname": "Hasturk",
+        "fullname": "Mustafa Hasturk",
         "email": "normal@info.com",
-        "password": "Hashed value",
+        "institution": 0,
     },
     "exception": null
 }
@@ -47,7 +46,7 @@
     "data": {
         "fullname": "Mustafa Hasturk",
         "email": "normal@info.com",
-        "instution": 0
+        "institution": 0
     },
     "exception": null
     }
