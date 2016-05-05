@@ -34,11 +34,9 @@
 ### Request
 ```json
 {
-    "name": "Mustafa",
-    "surname": "Hasturk",
+    "fullname": "Mustafa Hasturk",
     "email": "normal@info.com",
-    "password": "1234",
-    "district": "3"
+    "password": "1234"
 }
 ```
 
@@ -47,10 +45,9 @@
 {
     "serviceCode": 0,
     "data": {
-        "name": "Mustafa",
-        "surname": "Hasturk",
+        "fullname": "Mustafa Hasturk",
         "email": "normal@info.com",
-        "password": "Hashed value"
+        "instution": "0"
     },
     "exception": null
     }
