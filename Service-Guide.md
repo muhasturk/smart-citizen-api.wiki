@@ -59,7 +59,7 @@
 * if there is no params, then result is same reportType=0
 
 ### Request
-https://mustafahasturk.com/api/v1/getReportsOnMap?reportType=0
+https://mustafahasturk.com/api/getReportsOnMap?reportType=0
 
 ### Response
 ```json
@@ -95,7 +95,7 @@ https://mustafahasturk.com/api/v1/getReportsOnMap?reportType=0
 * URL params : reportId
 
 ### Request
-https://mustafahasturk.com/api/v1/getReportDetails?reportId=4
+https://mustafahasturk.com/api/getReportDetails?reportId=4
 
 ### Response
 ```json
@@ -126,7 +126,7 @@ https://mustafahasturk.com/api/v1/getReportDetails?reportId=4
     }
 }
 ```
-## giveReport
+## sendReport
 * POST Request
 * No URL params
 
