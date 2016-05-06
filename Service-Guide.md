@@ -16,13 +16,15 @@
 ### Response
 ```json
 {
-    "serviceCode": 0,
-    "data": {
-        "fullname": "Mustafa Hasturk",
-        "email": "normal@info.com",
-        "institution": 0,
-    },
-    "exception": null
+  "data": {
+    "email": "mustafa.hasturk@yandex.com",
+    "fullName": "Mustafa Hastürk",
+    "id": 22,
+    "roleId": 0,
+    "roleName": "Bağımsız"
+  },
+  "exception": null,
+  "serviceCode": 0
 }
 ```
 
