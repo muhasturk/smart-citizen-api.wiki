@@ -57,13 +57,13 @@ http://smart-citizen.mustafahasturk.com/memberSignUp
 }
 ```
 
-## getReportsByType?type=0
+## getReportsByType?reportType=0
 * GET Request
-* URL params : type
-* if there is no params, then result is same type=0
+* URL params : reportType
+* if there is no params, then result is same reportType=0
 
 ### Request
-http://smart-citizen.mustafahasturk.com/api/getReportsByType?type=0
+http://smart-citizen.mustafahasturk.com/api/getReportsByType?reportType=0
 
 ### Response
 ```json
@@ -103,12 +103,12 @@ http://smart-citizen.mustafahasturk.com/api/getReportsByType?type=0
 }
 ```
 
-## getReportDetails
+## getReportDetailsById
 * GET Request
 * URL params : reportId
 
 ### Request
-https://mustafahasturk.com/api/getReportDetails?reportId=4
+http://smart-citizen.mustafahasturk.com/api/getReportDetailsById?reportId=4
 
 ### Response
 ```json
@@ -127,7 +127,8 @@ https://mustafahasturk.com/api/getReportDetails?reportId=4
         "district": "Avcılar",
         "fullname": "Mustafa Hasturk", 
         "neighborhood": "Falanca Mahallesi",
-        "state": "Görülmedi", 
+        "statusId": 1, 
+        "status": "Görülmedi"
         "createdDate": "18-03-2016",
         "updatedDate": "25-03-2016",
         "imageUrl": "falancaadres.jpg"
@@ -143,18 +144,19 @@ https://mustafahasturk.com/api/getReportDetails?reportId=4
 * POST Request
 * No URL params
 
+http://smart-citizen.mustafahasturk.com/api/sendReport
+
 ### Request
 ```json
 {
     "email": "normal@info.com",
     "password": "1234",
-    "neighborhood": 1,
     "longitude": 28.714455,
     "latitude": 40.995466,
-    "locationDetail": "falanca sokak",
     "title": "Elektrik direği problemi",
     "description": "Sokağın ortasında bulunan elektrik direği arızalı",
-    "category": 1,
+    "type": "Elektrik",
+    "typeId": 1,
     "imageUrl": "falancaadres.jpg"
 }
 ```
@@ -165,12 +167,14 @@ https://mustafahasturk.com/api/getReportDetails?reportId=4
     "serviceCode": 0,
     "data": {
         "authorizedUser": null,
-        "category": "Elektrik",
+        "type": "Elektrik",
+        "typeId": "1",
         "city": "İstanbul",
         "createdDate": "05-05-2016",
         "description": "Sokağın ortasında bulunan elektrik direği arızalı",
         "district": "Avcılar",
-        "fullname": "Engin Işık",
+        "userNAme": "Engin Işık",
+        "userId": "Engin Işık",
         "imageUrl": "falancaadres.jpg",
         "latitude": 40.995466,
         "longitude": 28.714455,
