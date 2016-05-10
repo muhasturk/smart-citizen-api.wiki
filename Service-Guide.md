@@ -5,6 +5,7 @@
 * No URL params
 
 ### Request
+http://smart-citizen.mustafahasturk.com/memberLogin
 ```json
 {
     "email": "normal@info.com",
@@ -33,6 +34,7 @@
 * No URL params
 
 ### Request
+http://smart-citizen.mustafahasturk.com/memberSignUp
 ```json
 {
     "fullname": "Mustafa Hasturk",
@@ -55,40 +57,49 @@
 }
 ```
 
-## getReportsOnMap
+## getReportsByType?type=0
 * GET Request
-* URL params : reportType
-* if there is no params, then result is same reportType=0
+* URL params : type
+* if there is no params, then result is same type=0
 
 ### Request
-https://mustafahasturk.com/api/getReportsOnMap?reportType=0
+http://smart-citizen.mustafahasturk.com/api/getReportsByType?type=0
 
 ### Response
 ```json
 {
-    "serviceCode": 0,
-    "data": [
-     {
-        "description": "Falanca sorunların giderilmesi gerek",
-        "id": "4",
-        "latitude": "40.990347",
-        "longitude": "28.719055",
-        "reportType": "Çevre Temizliği",
-        "title": "Falanca title"
-     },
-     {
-        "description": "Sokak lambaları sorunlu çalışmakta",
-        "id": "15",
-        "latitude": "40.994673",
-        "longitude": "28.712522",
-        "reportType": "Elektrik",
-        "title": "Sokak Lambaları Sorunu"
-     }
-    ],
-    "exception": {
-        "exceptionCode" : 1,
-        "exceptionMessage": "Default message from backend"
-    }
+    "serviceCode": 0, 
+    "data": {
+        "elektrik": [
+        {
+            "title": "Falanca title",
+            "description": "Falanca sorunların giderilmesi gerek",
+            "id": "4",
+            "status": "Yeni",
+            "statusId": 0,
+            "count": 10
+        },
+        {
+            "title": "Falanca title",
+            "description": "Falanca sorunların giderilmesi gerek",
+            "id": "4",
+            "status": "Onaylı",
+            "statusId": 1,
+            "count": 10
+        }
+        ],
+        "su": [
+         {
+            "title": "Falanca title",
+            "description": "Falanca sorunların giderilmesi gerek",
+            "id": "4",
+            "status": "Tamamlandı",
+            "statusId": 2,
+            "count": 10
+        }
+        ]
+    },
+    "exception": null
 }
 ```
 
