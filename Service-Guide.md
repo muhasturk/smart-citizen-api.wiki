@@ -59,8 +59,19 @@ http://smart-citizen.mustafahasturk.com/memberSignUp
 }
 ```
 
+## /getUnorderedReportsByType?reportType=0
+* Not Implemented ❌
+* GET Request
+* URL Params: reportType
+
+### Request 
+http://smart-citizen.mustafahasturk.com/getUnorderedReportsByType?reportType=0
+
+### Response
+
+
 ## getReportsByType?reportType=0
-* Implemented ❌
+* Not Implemented ❌
 * GET Request
 * URL params : reportType
 * if there is no params, then result is same reportType=0
@@ -107,7 +118,7 @@ http://smart-citizen.mustafahasturk.com/api/getReportsByType?reportType=0
 ```
 
 ## getReportDetailsById
-* Implemented ❌
+* Not Implemented ❌
 * GET Request
 * URL params : reportId
 
@@ -145,7 +156,7 @@ http://smart-citizen.mustafahasturk.com/api/getReportDetailsById?reportId=4
 }
 ```
 ## sendReport
-* Implemented ❌
+* Not Implemented ❌
 * POST Request
 * No URL params
 
