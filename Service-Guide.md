@@ -68,8 +68,32 @@ http://smart-citizen.mustafahasturk.com/memberSignUp
 http://smart-citizen.mustafahasturk.com/getUnorderedReportsByType?reportType=0
 
 ### Response
-
-
+```json
+{
+    "serviceCode": 0,
+    "data": [
+     {
+        "description": "Falanca sorunların giderilmesi gerek",
+        "id": "4",
+        "latitude": "40.990347",
+        "longitude": "28.719055",
+        "type": "Çevre Temizliği",
+        "typeId": 3,
+        "title": "Falanca title"
+     },
+     {
+        "description": "Sokak lambaları sorunlu çalışmakta",
+        "id": "15",
+        "latitude": "40.994673",
+        "longitude": "28.712522",
+        "type": "Elektrik",
+        "typeId": 2,
+        "title": "Sokak Lambaları Sorunu"
+     }
+    ],
+    "exception": null
+}
+```
 ## getReportsByType?reportType=0
 * Not Implemented ❌
 * GET Request
