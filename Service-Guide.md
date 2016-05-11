@@ -1,6 +1,7 @@
 # API Documentation
 
 ## memberLogin
+* Implemented ✅
 * POST Request
 * No URL params
 
@@ -30,6 +31,7 @@ http://smart-citizen.mustafahasturk.com/memberLogin
 ```
 
 ## memberSignUp
+* Implemented ✅
 * POST Request
 * No URL params
 
@@ -58,6 +60,7 @@ http://smart-citizen.mustafahasturk.com/memberSignUp
 ```
 
 ## getReportsByType?reportType=0
+* Implemented ❌
 * GET Request
 * URL params : reportType
 * if there is no params, then result is same reportType=0
@@ -104,6 +107,7 @@ http://smart-citizen.mustafahasturk.com/api/getReportsByType?reportType=0
 ```
 
 ## getReportDetailsById
+* Implemented ❌
 * GET Request
 * URL params : reportId
 
@@ -141,6 +145,7 @@ http://smart-citizen.mustafahasturk.com/api/getReportDetailsById?reportId=4
 }
 ```
 ## sendReport
+* Implemented ❌
 * POST Request
 * No URL params
 
