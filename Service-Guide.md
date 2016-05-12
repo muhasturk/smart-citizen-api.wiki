@@ -48,14 +48,16 @@ http://smart-citizen.mustafahasturk.com/memberSignUp
 ### Response
 ```json
 {
-    "serviceCode": 0,
-    "data": {
-        "fullname": "Mustafa Hasturk",
-        "email": "normal@info.com",
-        "institution": 0
-    },
-    "exception": null
-    }
+  "data": {
+    "email": "noamadd@nfo.sm",
+    "fullName": "Mustafa Hasturk",
+    "id": 34,
+    "password": "12sss4",
+    "roleId": 0,
+    "roleName": "Bağımsız"
+  },
+  "exception": null,
+  "serviceCode": 0
 }
 ```
 
