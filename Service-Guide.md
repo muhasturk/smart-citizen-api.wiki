@@ -60,7 +60,7 @@ http://smart-citizen.mustafahasturk.com/memberSignUp
 ```
 
 ## /getUnorderedReportsByType?reportType=0
-* Not Implemented ❌
+* Implemented ✅
 * GET Request
 * URL Params: reportType
 
@@ -95,7 +95,7 @@ http://smart-citizen.mustafahasturk.com/getUnorderedReportsByType?reportType=0
 }
 ```
 ## getReportsByType?reportType=0
-* Not Implemented ❌
+* Implemented ✅
 * GET Request
 * URL params : reportType
 * if there is no params, then result is same reportType=0
