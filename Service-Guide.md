@@ -186,7 +186,7 @@ http://smart-citizen.mustafahasturk.com/api/getReportDetailsById?reportId=4
 * POST Request
 * No URL params
 
-http://smart-citizen.mustafahasturk.com/api/sendReport
+http://smart-citizen.mustafahasturk.com/sendReport
 
 ### Request
 ```json
