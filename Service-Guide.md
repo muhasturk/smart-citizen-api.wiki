@@ -236,7 +236,7 @@ http://smart-citizen.mustafahasturk.com/sendReport
 * URL params : userId
 
 ### Request
-http://smart-citizen.mustafahasturk.com/api/getReportsByUserId?userId=23
+http://smart-citizen.mustafahasturk.com/getReportsByUserId?userId=23
 
 ### Response
 ```json
