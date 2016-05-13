@@ -230,3 +230,44 @@ http://smart-citizen.mustafahasturk.com/sendReport
     }
 }
 ```
+## getReportsByUserId
+* Not Implemented ❌
+* GET Request
+* URL params : userId
+
+### Request
+http://smart-citizen.mustafahasturk.com/api/getReportsByUserId?userId=23
+
+### Response
+```json
+{
+  "data": [
+    {
+      "count": 9,
+      "description": "Sokağın başındaki elektrik direğinin ışığı yanmıyor",
+      "id": 10,
+      "imageUrl": "https://s3-us-west-2.amazonaws.com/smart-citizen/6B31782C-26E6-41FA-978F-543C062BB6BF-1968-000001C22F5451E1.png",
+      "reportId": 1,
+      "reportType": "Elektrik",
+      "status": "New",
+      "statusId": 1,
+      "title": "Elektrik Direği Işığı"
+    },
+    {
+      "count": 9,
+      "description": "Sokağın ortasında bulunan elektrik direği arızalı",
+      "id": 38,
+      "imageUrl": "https://s3-us-west-2.amazonaws.com/smart-citizen/6B31782C-26E6-41FA-978F-543C062BB6BF-1968-000001C22F5451E1.png",
+      "reportId": 1,
+      "reportType": "Elektrik",
+      "status": "New",
+      "statusId": 1,
+      "title": "Elektrik direği problemi"
+    }
+  ],
+    "exception": {
+        "exceptionCode" : 1,
+        "exceptionMessage": "Default message from backend"
+    }
+}
+```
