@@ -1,6 +1,7 @@
 # API Documentation
 
 ## memberLogin
+* API Status: Done
 * Implemented ✅
 * POST Request
 * No URL params
@@ -31,6 +32,7 @@ http://smart-citizen.mustafahasturk.com/memberLogin
 ```
 
 ## memberSignUp
+* API Status: Done
 * Implemented ✅
 * POST Request
 * No URL params
@@ -62,6 +64,7 @@ http://smart-citizen.mustafahasturk.com/memberSignUp
 ```
 
 ## /getUnorderedReportsByType?reportType=0
+* API Status: Done
 * Implemented ✅
 * GET Request
 * URL Params: reportType
@@ -97,6 +100,7 @@ http://smart-citizen.mustafahasturk.com/getUnorderedReportsByType?reportType=0
 }
 ```
 ## getReportsByType?reportType=0
+* API Status: Done
 * Implemented ✅
 * GET Request
 * URL params : reportType
@@ -144,6 +148,7 @@ http://smart-citizen.mustafahasturk.com/api/getReportsByType?reportType=0
 ```
 
 ## getReportDetailsById
+* API Status: Done
 * Not Implemented ❌
 * GET Request
 * URL params : reportId
@@ -169,7 +174,7 @@ http://smart-citizen.mustafahasturk.com/api/getReportDetailsById?reportId=4
         "fullname": "Mustafa Hasturk", 
         "neighborhood": "Falanca Mahallesi",
         "statusId": 1, 
-        "status": "Görülmedi"
+        "status": "Görülmedi",
         "createdDate": "18-03-2016",
         "updatedDate": "25-03-2016",
         "imageUrl": "falancaadres.jpg"
@@ -231,6 +236,7 @@ http://smart-citizen.mustafahasturk.com/sendReport
 }
 ```
 ## getReportsByUserId
+* API Status: Done
 * Not Implemented ❌
 * GET Request
 * URL params : userId
