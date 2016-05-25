@@ -187,13 +187,14 @@ http://smart-citizen.mustafahasturk.com/api/getReportDetailsById?reportId=4
 }
 ```
 ## sendReport
+* API Status ❌
 * Not Implemented ❌
 * POST Request
-* No URL params
 
 http://smart-citizen.mustafahasturk.com/sendReport
 
 ### Request
+All fields must.
 ```json
 {
     "email": "normal@info.com",
@@ -202,9 +203,8 @@ http://smart-citizen.mustafahasturk.com/sendReport
     "latitude": 40.995466,
     "title": "Elektrik direği problemi",
     "description": "Sokağın ortasında bulunan elektrik direği arızalı",
-    "type": "Elektrik",
-    "typeId": 1,
-    "imageUrl": "falancaadres.jpg"
+    "categoryId": "1",
+    "imageUrl": "https://aws.com/"
 }
 ```
 
@@ -214,25 +214,25 @@ http://smart-citizen.mustafahasturk.com/sendReport
     "serviceCode": 0,
     "data": {
         "authorizedUser": null,
-        "type": "Elektrik",
-        "typeId": "1",
+        "category": "Elektrik",
+        "categoryId": "1",
         "city": "İstanbul",
         "createdDate": "05-05-2016",
+        "createdBy": "Engin",
+        "createdById": "user id who is report this report"
         "description": "Sokağın ortasında bulunan elektrik direği arızalı",
         "district": "Avcılar",
-        "userNAme": "Engin Işık",
-        "userId": "Engin Işık",
         "imageUrl": "falancaadres.jpg",
         "latitude": 40.995466,
         "longitude": 28.714455,
         "neighborhood": "Üniversite Mahallesi",
-        "problemId": 38,
-        "state": "Görülmedi",
+        "reportId": 38,
         "title": "Elektrik direği problemi",
-        "updatedDate": null
+        "status": "New, Accepted, Working or Done",
+        "statusId": "0, 1, 2 or 3",
+        "count": 0
     },
     "exception": null
-    }
 }
 ```
 ## getReportsByUserId
