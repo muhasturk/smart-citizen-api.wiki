@@ -107,7 +107,7 @@ http://smart-citizen.mustafahasturk.com/getUnorderedReportsByType?reportType=0
 * if there is no params, then result is same reportType=0
 
 ### Request
-http://smart-citizen.mustafahasturk.com/api/getReportsByType?reportType=0
+http://smart-citizen.mustafahasturk.com/getReportsByType?reportType=0
 
 ### Response
 ```json
@@ -154,7 +154,7 @@ http://smart-citizen.mustafahasturk.com/api/getReportsByType?reportType=0
 * URL params : reportId
 
 ### Request
-http://smart-citizen.mustafahasturk.com/api/getReportDetailsById?reportId=4
+http://smart-citizen.mustafahasturk.com/getReportDetailsById?reportId=4
 
 ### Response
 ```json
