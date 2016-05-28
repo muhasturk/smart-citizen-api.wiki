@@ -219,7 +219,7 @@ All fields must.
         "city": "İstanbul",
         "createdDate": "05-05-2016",
         "createdBy": "Engin",
-        "createdById": "user id who is report this report"
+        "createdById": "user id who is report this report",
         "description": "Sokağın ortasında bulunan elektrik direği arızalı",
         "district": "Avcılar",
         "imageUrl": "falancaadres.jpg",
