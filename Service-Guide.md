@@ -1,7 +1,7 @@
 # API Documentation
 
 ## memberLogin
-* API Status: Done
+* API Status: ✅
 * Implemented ✅
 * POST Request
 * No URL params
@@ -32,7 +32,7 @@ http://smart-citizen.mustafahasturk.com/memberLogin
 ```
 
 ## memberSignUp
-* API Status: Done
+* API Status: ✅
 * Implemented ✅
 * POST Request
 * No URL params
@@ -64,7 +64,7 @@ http://smart-citizen.mustafahasturk.com/memberSignUp
 ```
 
 ## /getUnorderedReportsByType?reportType=0
-* API Status: Done
+* API Status: ✅
 * Implemented ✅
 * GET Request
 * URL Params: reportType
@@ -100,7 +100,7 @@ http://smart-citizen.mustafahasturk.com/getUnorderedReportsByType?reportType=0
 }
 ```
 ## getReportsByType?reportType=0
-* API Status: Done
+* API Status: ✅
 * Implemented ✅
 * GET Request
 * URL params : reportType
@@ -148,7 +148,7 @@ http://smart-citizen.mustafahasturk.com/getReportsByType?reportType=0
 ```
 
 ## getReportDetailsById
-* API Status: Done
+* API Status: ✅
 * Not Implemented ❌
 * GET Request
 * URL params : reportId
@@ -187,7 +187,7 @@ http://smart-citizen.mustafahasturk.com/getReportDetailsById?reportId=4
 }
 ```
 ## sendReport
-* API Status ❌
+* API Status ✅
 * Not Implemented ❌
 * POST Request
 
@@ -203,7 +203,7 @@ All fields must.
     "latitude": 40.995466,
     "title": "Elektrik direği problemi",
     "description": "Sokağın ortasında bulunan elektrik direği arızalı",
-    "categoryId": "1",
+    "categoryId": 1,
     "imageUrl": "https://aws.com/"
 }
 ```
@@ -215,7 +215,7 @@ All fields must.
     "data": {
         "authorizedUser": null,
         "category": "Elektrik",
-        "categoryId": "1",
+        "categoryId": 1,
         "city": "İstanbul",
         "createdDate": "05-05-2016",
         "createdBy": "Engin",
@@ -236,7 +236,7 @@ All fields must.
 }
 ```
 ## getReportsByUserId
-* API Status: Done
+* API Status: ✅
 * Not Implemented ❌
 * GET Request
 * URL params : userId
