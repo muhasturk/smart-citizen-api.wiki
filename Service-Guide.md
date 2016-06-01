@@ -287,3 +287,30 @@ http://smart-citizen.mustafahasturk.com/getReportsByUserId?userId=23
   "serviceCode": 0
 }
 ```
+
+## voteReport
+* API Status ✅
+* Not Implemented ❌
+* POST Request
+
+http://smart-citizen.mustafahasturk.com/voteReport
+
+### Request
+All fields must.
+```json
+{
+    "email": "iskengin@gmail.com",
+    "password": "12345",
+    "problemId" : 4,
+    "assent": 1
+}
+```
+
+### Response
+```json
+{
+  "data": null,
+  "exception": null,
+  "serviceCode": 0
+}
+```
