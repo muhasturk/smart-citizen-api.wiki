@@ -302,7 +302,7 @@ All fields must.
     "email": "iskengin@gmail.com",
     "password": "12345",
     "problemId" : 4,
-    "assent": 0 or 1
+    "assent": "0 or 1"
 }
 ```
 
@@ -328,7 +328,7 @@ All fields must.
     "email": "iskengin@gmail.com",
     "password": "12345",
     "reportId" : 4,
-    "type": 2 or 3
+    "type": "2 or 3"
 }
 ```
 
