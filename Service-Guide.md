@@ -302,7 +302,33 @@ All fields must.
     "email": "iskengin@gmail.com",
     "password": "12345",
     "problemId" : 4,
-    "assent": 1
+    "assent": 0 or 1
+}
+```
+
+### Response
+```json
+{
+  "data": null,
+  "exception": null,
+  "serviceCode": 0
+}
+```
+## authorizedReaction
+* API Status ✅
+* Not Implemented ❌
+* POST Request
+
+http://smart-citizen.mustafahasturk.com/authorizedReaction
+
+### Request
+All fields must.
+```json
+{
+    "email": "iskengin@gmail.com",
+    "password": "12345",
+    "reportId" : 4,
+    "type": 2 or 3
 }
 ```
 
